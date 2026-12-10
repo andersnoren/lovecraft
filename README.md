@@ -1,5 +1,14 @@
 # Lovecraft
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/lovecraft?label=WordPress.org)](https://wordpress.org/themes/lovecraft/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/lovecraft)](https://wordpress.org/themes/lovecraft/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/lovecraft)](https://wordpress.org/support/theme/lovecraft/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.5+](https://img.shields.io/badge/WordPress-4.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.4+](https://img.shields.io/badge/PHP-5.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-lovecraft.andersnoren.se-1f1f1f)](https://lovecraft.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=lovecraft)
+
 Lovecraft is a beautiful two-column theme for bloggers. It features a responsive design, great typography, Block Editor support, a full-width header image (which is replaced with the post thumbnail on single posts/pages), custom accent color support, custom logo support, editor style support, recent posts and recent comments widgets with thumbnails, and a full-width template.
 
 ![Lovecraft](https://github.com/andersnoren/lovecraft/blob/master/screenshot.jpg)
@@ -7,7 +16,7 @@ Lovecraft is a beautiful two-column theme for bloggers. It features a responsive
 You can download the latest stable release of Lovecraft [from WordPress.org](https://wordpress.org/themes/lovecraft/).
 
 ## Installing Lovecraft
-1. Download the latest stable version of Lovecraft through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Lovecraft”. You can also download it from [WordPress.org](https://wordpress.org/themes/lovecraft/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
